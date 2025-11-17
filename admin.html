@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel - To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div>
+    <h2>Admin Panel</h2>
+    <button onclick="window.location.href='index.html'">Back to To-Do</button>
+    <div>
+      <label>User Filter:
+        <select id="user-filter" onchange="renderAdminTodos()"></select>
+      </label>
+      <label>Status Filter:
+        <select id="status-filter" onchange="renderAdminTodos()">
+          <option value="all">All</option>
+          <option value="incomplete">Incomplete</option>
+          <option value="complete">Complete</option>
+        </select>
+      </label>
+    </div>
+    <table id="admin-table">
+      <thead>
+        <tr>
+          <th>User</th>
+          <th>Task</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <script src="main.js"></script>
+  <script>
+    // Check if current user is admin
+    if (!window.localStorage.getItem("currentUser") || JSON.parse(window.localStorage.getItem("currentUser")).username !== "admin") {
+      alert("Access denied. Only admin can view this page.");
+      window.location.href = "index.html";
+    } else {
+      renderAdminUsers();
+      renderAdminTodos();
+    }
+  </script>
+</body>
+</html>

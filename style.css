@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 40px;
+}
+
+#auth-container, #todo-container, .admin-panel {
+  max-width: 400px;
+  background: white;
+  margin: auto;
+  padding: 2em;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+input[type="text"], input[type="password"] {
+  width: 90%;
+  margin: 0.5em 0;
+  padding: 0.5em;
+  font-size: 1em;
+}
+
+button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 0.5em 1em;
+  margin: 0.5em 0.25em;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #125fac;
+}
+
+ul#todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+ul#todo-list li {
+  display: flex;
+  align-items: center;
+  margin: 0.25em 0;
+  background: #f1f1f1;
+  padding: 0.5em;
+  border-radius: 4px;
+}
+
+li.complete {
+  text-decoration: line-through;
+  color: #888;
+}
+
+li span.editable {
+  flex: 1;
+  cursor: pointer;
+}
+
+/* Admin Table */
+#admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
+  font-size: 0.95em;
+}
+
+#admin-table th, #admin-table td {
+  border: 1px solid #ccc;
+  padding: 0.5em;
+}
+
+#admin-table th {
+  background: #e0e0e0;
+}
+
+#admin-link {
+  margin-left: 1em;
+  text-decoration: underline;
+}
